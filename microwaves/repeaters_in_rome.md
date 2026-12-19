@@ -1,7 +1,7 @@
 ## Amateur radio repeaters in Rome and nearby hills
 
 
-| Mode | Callsign | Site | RX (MHz) | TX (MHz) | Access | Operator / trustee |
+| Mode | Callsign | Site | RX (MHz) | TX (MHz) | Access | Operator |
 |---|---|---|---:|---:|---|---|
 | **FM** | IR0ZYV (RU106, ex RU20) | Monte Mario, Rome | 431.3250 | 432.9250 | CTCSS 67.0 Hz | [ARI Roma Capitale](www.ariroma.it) |
 | **FM** | IR0AAJ | Castelli Romani | 145.7875 | 145.1875 | CTCSS 67.0 Hz | [CISAR Roma](www.cisarroma.it) |
