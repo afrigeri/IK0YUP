@@ -4,7 +4,7 @@
 | Mode | Callsign | Site | RX (MHz) | TX (MHz) | Access | Operator |
 |---|---|---|---:|---:|---|---|
 | **FM** | IR0ZYV  | Monte Mario, Rome | 431.3250 | 432.9250 | CTCSS 67.0 Hz | [ARI Roma Capitale](https://www.ariroma.it) |
-| **FM** | IR0AAJ | Castelli Romani | 145.7875 | 145.1875 | CTCSS 67.0 Hz | [CISAR Roma](https://www.cisarroma.it) |
+| **FM** | IR0AAJ | Monte Guadagnolo | 145.7875 | 145.1875 | CTCSS 67.0 Hz | [CISAR Roma](https://www.cisarroma.it) |
 | **FM/EchoLink** | IR0UFL | Monte Cavo | 430.3750 | 431.9750 | CTCSS 67.0 Hz |[IZ0KY](https://www.ik2ane.it) |
 | **D‑STAR** | IR0ZZR | Northern Rome | 430.9375 | 435.9375 | — | [IZ0ZTL](https://www.repeaterbook.com) |
 | **D‑STAR** | IR0MA | Monte Cavo | 430.4000 | 435.4000¹ | — | [IK0YYY](https://www.ik2ane.it) |
