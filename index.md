@@ -5,10 +5,9 @@ layout: default
 
 ![Young Frankenstein](images/youngfrankenstein.jpg)
 
-Since 1995 I'm an italian radio amateur, enjoying the ham projects and events.  I like CW and QRP.
+Since 1995 I'm an italian radio amateur, enjoying experimenting and joining ham events.  I like CW and QRP, but I most of all I love to learn more every day.
 
-Here you can find ideas and projects which I share with other radio amateurs worldwide.  
-
+Here you are ideas and projects I share with other radio amateurs worldwide.  
 
  * [Morse Code or CW](CW/)
  * [Hardware projects](projects/)
