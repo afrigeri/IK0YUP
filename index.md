@@ -3,7 +3,7 @@ title: 'Welcome to IK0YUP GitHub Pages'
 layout: default
 ---
 
-![Young Frankenstein](images/youngfrankenstein.jpg)
+![Young Frankenstein](images/yf/youngfrankenstein.jpg)
 
 Since 1995 I'm an italian radio amateur, enjoying experimenting and joining ham events.  I like CW and QRP, but I most of all I love to learn more every day.
 
