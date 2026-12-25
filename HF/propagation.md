@@ -13,6 +13,8 @@ The classic and only one: Hamclock by WB0OEW, sk in 2026
   ></iframe>
 </div>
 
+Now the hamclock is availabe under the MIT license <a href="https://github.com/openhamclock/hamclock">here</a> 
+
 
 <center>
 <img src="http://www.hamqsl.com/solar101vhf.php"/>
